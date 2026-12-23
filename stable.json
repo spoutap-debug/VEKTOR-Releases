@@ -1,11 +1,11 @@
 {
   "product": "VEKTOR",
   "channel": "stable",
-  "version": "0.4.2",
-  "installer_url": "https://github.com/spoutap-debug/VEKTOR-Releases/releases/download/v0.4.2/VEKTOR-Setup-0.4.2.exe",
-  "sha256": "5dae5398476d59df1a0ebceb3bb6ee5dafb36ecc4ae1877a60d1132344069d77",
-  "release_notes_ru": "Автоматическое сохранение настроек прицела между запусками приложения.",
-  "release_notes_en": "Automatically saves crosshair settings between application launches.",
+  "version": "0.4.3",
+  "installer_url": "https://github.com/spoutap-debug/VEKTOR-Releases/releases/download/v0.4.3/VEKTOR-Setup-0.4.3.exe",
+  "sha256": "f356bbe572e49b7bf97553275b2f42f012893e766cd7030b8b1890db54325df3",
+  "release_notes_ru": "Добавлена автоматическая проверка обновлений при каждом запуске VEKTOR. Приложение проверяет наличие новой версии до открытия главного окна и предлагает установить обновление. Если интернет или GitHub недоступен, VEKTOR продолжает запускаться в обычном режиме. Ручная проверка обновлений также сохранена.",
+  "release_notes_en": "Added automatic update checks every time VEKTOR starts. The application checks for new versions before opening the main window and offers to install available updates. If the internet connection or GitHub is unavailable, VEKTOR continues launching normally. Manual update checks are still available.",
   "mandatory": false,
-  "signature": "nL9XzTZy+K/P8Q11mXscHRO765cdWh4zhrhZkmWr5UajgG+fYekZb7ACqN8eygiNWRAj6y38CedTn8ziFTA9Bw=="
+  "signature": "qK7P6qgWtXukmrwEJwSbRBhz6QaMw1uqmo+5746G30iltEE1Vy/v470LUayWi7OEXKIN0BBkWmkynNZlGi25CA=="
 }
