@@ -1,11 +1,11 @@
 {
   "product": "VEKTOR",
   "channel": "stable",
-  "version": "0.4.3",
-  "installer_url": "https://github.com/spoutap-debug/VEKTOR-Releases/releases/download/v0.4.3/VEKTOR-Setup-0.4.3.exe",
-  "sha256": "f356bbe572e49b7bf97553275b2f42f012893e766cd7030b8b1890db54325df3",
-  "release_notes_ru": "Добавлена автоматическая проверка обновлений при каждом запуске VEKTOR. Приложение проверяет наличие новой версии до открытия главного окна и предлагает установить обновление. Если интернет или GitHub недоступен, VEKTOR продолжает запускаться в обычном режиме. Ручная проверка обновлений также сохранена.",
-  "release_notes_en": "Added automatic update checks every time VEKTOR starts. The application checks for new versions before opening the main window and offers to install available updates. If the internet connection or GitHub is unavailable, VEKTOR continues launching normally. Manual update checks are still available.",
+  "version": "0.4.4",
+  "installer_url": "https://github.com/spoutap-debug/VEKTOR-Releases/releases/download/v0.4.4/VEKTOR-Setup-0.4.4.exe",
+  "sha256": "edcf853803665bf749e32372fa7b256bf17433f977b986519f776445bbb935f1",
+  "release_notes_ru": "Обновлён интерфейс VEKTOR. Переработаны разделы настроек и пресетов, добавлено управление автоматической проверкой обновлений при запуске. Убраны дублирующие заголовки. Автоматическое сохранение прицела продолжает работать. Улучшена компактность и наглядность списка пресетов.",
+  "release_notes_en": "Updated VEKTOR interface. Redesigned the Settings and Presets sections and added a toggle for automatic update checks on startup. Removed duplicate headings. Automatic crosshair saving continues to work. Improved the Presets layout for a more compact and readable experience.",
   "mandatory": false,
-  "signature": "qK7P6qgWtXukmrwEJwSbRBhz6QaMw1uqmo+5746G30iltEE1Vy/v470LUayWi7OEXKIN0BBkWmkynNZlGi25CA=="
+  "signature": "hrMV3cdp72H6/EHwKGIFXTSBaf12z1YoTL87nVPaf04reedPSnm0I9e/9gAJvd7tFkxYKZiv/RuCC3q3+/iXDQ=="
 }
