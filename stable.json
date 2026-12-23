@@ -1,0 +1,11 @@
+{
+  "product": "VEKTOR",
+  "channel": "stable",
+  "version": "0.4.1",
+  "installer_url": "https://github.com/spoutap-debug/VEKTOR-Releases/releases/download/v0.4.1/VEKTOR-Setup-0.4.1.exe",
+  "sha256": "a626f9db16c2ab9339691daa92e3af2c770b695e7f41e4bbf5837455bb07131c",
+  "release_notes_ru": "Первый публичный релиз VEKTOR",
+  "release_notes_en": "First public release of VEKTOR",
+  "mandatory": false,
+  "signature": "NK5rXSD9stXkxu9vybr2t62dmAXEbMuZ3YOdqg7AMZX2jj336K7uFP9XFo24XBVlt0Ram0SCmKTZDGvAPWy+Dw=="
+}
